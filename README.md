@@ -46,8 +46,8 @@ Traditional RAG systems are often "blind" to visual data. **PolicyAuditor-MM-RAG
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/PolicyAuditor_MM_RAG.git
-cd PolicyAuditor_MM_RAG
+git clone https://github.com/abdulmonimlodhi/PolicyAuditor-MM-RAG.git
+cd PolicyAuditor-MM-RAG
 
 ```
 
